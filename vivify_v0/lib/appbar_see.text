@@ -1,0 +1,12 @@
+Scaffold(
+  extendBodyBehindAppBar: true,
+  appBar: AppBar(
+    backgroundColor: Colors.transparent,
+    elevation: 0,
+  ),
+  body: Container(
+    decoration: BoxDecoration(
+      gradient: ...
+    ),
+  ),
+);
