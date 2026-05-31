@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:vivify_v0/utils/bg_color.dart';
 
-class Historyscreen extends StatefulWidget {
-  const Historyscreen({super.key});
+class Camerascreen extends StatefulWidget {
+  const Camerascreen({super.key});
 
   @override
-  State<Historyscreen> createState() => _HistoryscreenState();
+  State<Camerascreen> createState() => _CamerascreenState();
 }
 
-class _HistoryscreenState extends State<Historyscreen> {
+class _CamerascreenState extends State<Camerascreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -16,7 +16,7 @@ class _HistoryscreenState extends State<Historyscreen> {
         child: Container(
           decoration: BoxDecoration(gradient: AppGradients.primary),
           child: Center(
-            child: Text("History", style: TextStyle(color: Colors.white)),
+            child: Text("Camera", style: TextStyle(color: Colors.white)),
           ),
         ),
       ),

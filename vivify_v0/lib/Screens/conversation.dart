@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:vivify_v0/utils/bg_color.dart';
+import 'package:vivify_v0/utils/searchbar.dart';
 
 class Conversation extends StatefulWidget {
   const Conversation({super.key});
@@ -15,9 +16,7 @@ class _ConversationState extends State<Conversation> {
       body: SizedBox.expand(
         child: Container(
           decoration: BoxDecoration(gradient: AppGradients.primary),
-          child: Center(
-            child: Text("Conversation", style: TextStyle(color: Colors.white)),
-          ),
+          child: Center(child: CustomSearchBar()),
         ),
       ),
     );
